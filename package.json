@@ -1,0 +1,24 @@
+{
+  "name": "tiendarodoamec-api",
+  "version": "1.0.0",
+  "description": "API REST para la tienda Rodoamec, desarrollada con Express y MySQL",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "express",
+    "mysql",
+    "api",
+    "tienda",
+    "rodoamec"
+  ],
+  "author": "Rodolfo Amézquita Celeita",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "mysql": "^2.18.1"
+  }
+}
